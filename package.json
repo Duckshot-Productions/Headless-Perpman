@@ -28,7 +28,7 @@
     "@types/express": "^5.0.6",
     "commander": "^11.0.0",
     "express": "^5.2.1",
-    "puppeteer": "^24.9.0",
+    "puppeteer": "^25.4.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2"
   },
